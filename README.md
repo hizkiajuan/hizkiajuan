@@ -21,6 +21,7 @@ Frontend Engineer with 10 years of experience building React and TypeScript prod
 - **[DevLog](https://devlog.hizkiajuan.com)** - Developer journal for documenting experiments, technical insights, and engineering learnings, featuring a syntax-inspired interface and interactive commenting.
 - **[DejaView](https://dejaview.hizkiajuan.com)** - The same UI components in the style of 28 well-known products, side by side. Mix the parts you like, then copy the tokens or a brief your AI agent can apply.
 - **[WorkLog](https://worklog.hizkiajuan.com)** - Minimalist productivity workspace to track daily progress, manage tasks, and capture small wins and learning moments.
+- **[Tools](https://tools.hizkiajuan.com)** - Image and PDF tools that run in the browser: shrink a photo under an upload limit, convert HEIC, remove location data, merge, split and compress PDFs. Nothing is uploaded.
 - **[Segno](https://segno.hizkiajuan.com)** - Chord sheet language and editor for worship bands: type chords as words and lyrics in quotes, and get a sheet with every beat counted, repeats drawn, and any key or Nashville numbers.
 
 ### Other Work
