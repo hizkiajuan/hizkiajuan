@@ -19,6 +19,7 @@ Frontend Engineer with 10 years of experience building React and TypeScript prod
 - **[GitSync](https://gitsync.hizkiajuan.com)** - Open-source macOS menu bar app that shows which Git repositories on your Mac and your SSH computers need a push, a pull, or an upstream fix. It only reads.
 - **[QuickSip](https://quicksip.hizkiajuan.com)** - Daily news briefings in English and Indonesian, summarized by Claude from curated feeds, with an AI chat about each story.
 - **[DevLog](https://devlog.hizkiajuan.com)** - Developer journal for documenting experiments, technical insights, and engineering learnings, featuring a syntax-inspired interface and interactive commenting.
+- **[DejaView](https://dejaview.hizkiajuan.com)** - The same UI components in the style of 28 well-known products, side by side. Mix the parts you like, then copy the tokens or a brief your AI agent can apply.
 - **[WorkLog](https://worklog.hizkiajuan.com)** - Minimalist productivity workspace to track daily progress, manage tasks, and capture small wins and learning moments.
 - **[Segno](https://segno.hizkiajuan.com)** - Chord sheet language and editor for worship bands: type chords as words and lyrics in quotes, and get a sheet with every beat counted, repeats drawn, and any key or Nashville numbers.
 
