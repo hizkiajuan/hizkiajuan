@@ -6,15 +6,21 @@ location: Jakarta, Indonesia
 
 # Hi, I'm Juan 👋
 
-Frontend Engineer with 10 years of experience leading, building, and delivering production-grade web applications. Specialized in scalable frontend architecture and high engineering standards, with a strong focus on integrating AI into modern development workflows.
+Frontend Engineer with 10 years of experience building React and TypeScript products, from enterprise training platforms to B2B tax software. I lead frontend architecture, own features end to end, and ship LLM features in my own products.
 
 ## Projects
 
 ### Featured
 
 - **[jSite](https://hizkiajuan.com)** - Personal portfolio with a VS Code and Apple-inspired interface, showcasing projects, experience, and experiments in a unique developer-centric UI.
+- **[Superfin](https://superfin.hizkiajuan.com)** - Personal finance PWA with budgets, bills and goals on a double-entry ledger. Works offline, in English and Indonesian.
+- **[Pinfolio](https://pinfolio.hizkiajuan.com)** - Bookmark library with collections, search, a Chrome extension, and AI autofill for tags and summaries on your own API key.
+- **[Pinprompt](https://pinprompt.hizkiajuan.com)** - Open-source Chrome extension: comment on your running React app the way you comment in Figma, then copy one precise prompt for your AI tool.
+- **[GitSync](https://gitsync.hizkiajuan.com)** - Open-source macOS menu bar app that shows which Git repositories on your Mac and your SSH computers need a push, a pull, or an upstream fix. It only reads.
+- **[QuickSip](https://quicksip.hizkiajuan.com)** - Daily news briefings in English and Indonesian, summarized by Claude from curated feeds, with an AI chat about each story.
 - **[DevLog](https://devlog.hizkiajuan.com)** - Developer journal for documenting experiments, technical insights, and engineering learnings, featuring a syntax-inspired interface and interactive commenting.
 - **[WorkLog](https://worklog.hizkiajuan.com)** - Minimalist productivity workspace to track daily progress, manage tasks, and capture small wins and learning moments.
+- **[Segno](https://segno.hizkiajuan.com)** - Chord sheet language and editor for worship bands: type chords as words and lyrics in quotes, and get a sheet with every beat counted, repeats drawn, and any key or Nashville numbers.
 
 ### Other Work
 
@@ -25,6 +31,8 @@ Frontend Engineer with 10 years of experience leading, building, and delivering 
 - **[ISC Globe](https://iscglobe.demo.hzkjn.app/)** - Corporate website for ISC Globe presenting company profile, services, and global presence.
 - **[Words Worth Sharing](https://wws.hizkiajuan.com/)** - A curated space for sharing meaningful quotes, reflections, and inspirational thoughts.
 - **[Rupiah Denominator](https://rupiah.hizkiajuan.com)** - Utility tool for visualizing and understanding Indonesian Rupiah denominations and numeric formatting.
+- **[jCloud](https://hizkiajuan.com/jcloud)** - Private photo and video library on my own disk: backs up our iPhones, keeps every original untouched, with albums, places, search and On this day. No photo is stored online.
+- **[Docket](https://hizkiajuan.com/docket)** - Capture box for my Mac: ⌃⌥Space saves a task or idea in two seconds, and a coding agent files it into the right GitHub repo, board or notes.
 - **[AVIOS](https://x.com/hizkiajuans/status/1726200881329430738?s=20)** - Company website for Anugerah Inova Indonesia (AVIOS).
 - **[Mega Arisan](https://x.com/hizkiajuans/status/1757326158897861078?s=20)** - Web application for managing and visualizing community-based rotating savings (arisan).
 - **[Tokorame](https://x.com/hizkiajuans/status/1755460421136560470?s=20)** - E-commerce application focused on clean product presentation and browsing experience, inspired by Tokopedia.
